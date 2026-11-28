@@ -1,3 +1,4 @@
 node_modules/
 .expo/
+dist/
 src/services/FirebaseConfig.js
