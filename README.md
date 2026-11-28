@@ -26,7 +26,7 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 
 ## Questao 2 - Avaliacoes no Firebase
 
-- ID do meu projeto Firebase:
+- ID do meu projeto Firebase: tuWgqehWsieHCQnbCTdE
 
 ## Questao 4 - Problemas escondidos
 
