@@ -16,7 +16,7 @@ export default function ListaScreen({ navigation }) {
       data={produtos}
       keyExtractor={(item) => String(item.id)}
       renderItem={({ item }) => (
-        <Pressable style={styles.item} onPress={() => navigation.navigate('Detalhe', { id: item.id })}>
+        <Pressable> style= {styles.item} onPress= {() => navigation.navigate('Detalhe', { produtoId: item.id })}
           <Text style={styles.titulo}>{item.title}</Text>
           <Text>R$ {item.price}</Text>
           <Pressable onPress={() => alternarFavorito(item.id)}>
